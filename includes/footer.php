@@ -1,0 +1,1 @@
+</main><footer class="footer">Hostel Booking Management System</footer></body></html>

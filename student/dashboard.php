@@ -1,0 +1,3 @@
+<?php
+require_once '../config/database.php';require_once '../includes/auth.php';require_role('student');$q=$pdo->prepare('SELECT COUNT(*) FROM bookings WHERE user_id=?');$q->execute([$_SESSION['user_id']]);$n=(int)$q->fetchColumn();$page_title='Student Dashboard';$base_path='../';require '../includes/header.php';?>
+<section class="card"><h1>Student Dashboard</h1><p>Welcome, <?=e($_SESSION['full_name'])?>. Your booking requests: <strong><?=$n?></strong></p><a class="btn" href="rooms.php">Browse Rooms</a> <a class="btn secondary" href="bookings.php">My Bookings</a> <a class="btn secondary" href="payments.php">My Payments</a></section><?php require '../includes/footer.php';?>
