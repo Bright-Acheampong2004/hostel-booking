@@ -1,1 +1,154 @@
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f3f6fa;color:#243247;line-height:1.5}.topbar{background:#123b66;color:white;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}.topbar a{color:white;text-decoration:none;margin-right:12px}.brand{font-weight:bold;font-size:20px}.container{width:min(1100px,94%);margin:28px auto;min-height:70vh}.card{background:white;padding:22px;border-radius:10px;box-shadow:0 3px 14px #18365312;margin-bottom:18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}.stat{font-size:28px;font-weight:bold;color:#1263a5}.btn,button{display:inline-block;border:0;border-radius:6px;padding:10px 14px;background:#1263a5;color:white;text-decoration:none;cursor:pointer;font-size:14px;margin:3px 0}.secondary{background:#64748b}.danger{background:#b42318}.small{padding:6px 9px;font-size:12px}label{display:block;font-weight:bold;margin:13px 0 5px}input,select,textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:6px;font:inherit;margin-bottom:8px}textarea{min-height:85px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:11px;text-align:left;border-bottom:1px solid #e2e8f0;vertical-align:top}th{background:#edf3f9}.inline-form{display:inline}.alert{padding:12px;background:#e7f5ec;color:#17643a;border-radius:6px;margin:12px 0}.error{background:#fff0f0;color:#9f1d1d}.page-heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}.footer{text-align:center;padding:20px;color:#64748b}@media(max-width:600px){.card{padding:15px}td,th{font-size:13px;padding:8px}}
+/* =================================
+HOSTEL BOOKING MANAGEMENT SYSTEM
+Modern Login Page Design
+================================= */
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Segoe UI', Arial, sans-serif;
+background: linear-gradient(135deg, #eaf2ff, #f8fbff);
+color: #263445;
+min-height: 100vh;
+}
+/* Navigation bar */
+.navbar {
+background: #123b70 !important;
+padding: 16px 35px;
+box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+.navbar-brand {
+color: white !important;
+font-size: 23px;
+font-weight: 700;
+letter-spacing: 0.5px;
+}
+.navbar a {
+color: white !important;
+text-decoration: none;
+font-weight: 500;
+}
+.navbar a:hover {
+color: #b9d7ff !important;
+}
+/* Main login area */
+.container {
+padding-top: 55px;
+padding-bottom: 40px;
+}
+/* Login form card */
+form {
+background: white;
+max-width: 470px;
+margin: 25px auto;
+padding: 38px;
+border-radius: 16px;
+box-shadow: 0 10px 35px rgba(25, 65, 115, 0.12);
+border: 1px solid #e5edf8;
+}
+/* Page heading */
+h2 {
+text-align: center;
+color: #123b70;
+font-size: 30px;
+font-weight: 700;
+margin-bottom: 28px;
+}
+/* Form labels */
+label {
+display: block;
+font-weight: 600;
+margin-bottom: 9px;
+color: #34465e;
+}
+/* Input fields */
+input[type="email"],
+input[type="text"],
+input[type="password"],
+input[type="tel"] {
+width: 100%;
+padding: 13px 15px;
+border: 1px solid #d5dfed;
+border-radius: 9px;
+background: #f8faff;
+outline: none;
+margin-bottom: 22px;
+font-size: 15px;
+transition: 0.3s ease;
+}
+input:focus {
+border-color: #2675cf;
+background: white;
+box-shadow: 0 0 0 4px rgba(38,117,207,0.12);
+}
+/* Login button */
+button,
+.btn-primary {
+display: inline-block;
+width: 100%;
+background: #1769bd !important;
+color: white !important;
+border: none !important;
+padding: 13px;
+border-radius: 9px;
+font-size: 16px;
+font-weight: 600;
+cursor: pointer;
+transition: 0.3s ease;
+}
+button:hover,
+.btn-primary:hover {
+background: #104c91 !important;
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(23,105,189,0.2);
+}
+/* Links */
+a {
+color: #1769bd;
+text-decoration: none;
+font-weight: 500;
+}
+a:hover {
+color: #104c91;
+text-decoration: underline;
+}
+/* Registration link */
+p {
+text-align: center;
+margin-top: 20px;
+color: #65758b;
+}
+/* Alerts */
+.alert {
+max-width: 470px;
+margin: 15px auto;
+padding: 13px;
+border-radius: 9px;
+}
+/* Footer */
+footer {
+text-align: center;
+padding: 25px;
+color: #75849a;
+margin-top: 35px;
+}
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+.navbar {
+padding: 14px 18px;
+}
+.container {
+    padding: 25px 15px;
+}
+
+form {
+    padding: 25px 20px;
+    margin: 15px auto;
+}
+
+h2 {
+    font-size: 25px;
+}
+}

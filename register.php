@@ -30,7 +30,7 @@ require 'includes/header.php';
 <div class="panel form-card">
     <h2 class="h4 mb-3">Create Student Account</h2>
     <?php if ($error): ?><div class="alert alert-danger"><?= htmlspecialchars($error) ?></div><?php endif; ?>
-    <form method="post">
+    <form method="post"> 
         <div class="mb-3"><label class="form-label">Full name</label><input class="form-control" name="full_name" required maxlength="120"></div>
         <div class="mb-3"><label class="form-label">Email</label><input class="form-control" type="email" name="email" required></div>
         <div class="mb-3"><label class="form-label">Phone number</label><input class="form-control" name="phone"></div>
