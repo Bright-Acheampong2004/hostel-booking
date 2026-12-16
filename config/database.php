@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 $host = 'localhost';
 $dbname = 'hostel_booking';
-$username = 'root';
-$password = '1234'; // Default XAMPP MySQL password is usually empty.
+$username = 'hostel';
+$password = 'hostel_pass';
 
 try {
     $pdo = new PDO(
